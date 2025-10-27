@@ -1,0 +1,463 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+  --primary-color: #0D585F;
+  --secoundry-color: #E4F1E1;
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  z-index: 1;
+}
+
+nav {
+  padding: 18px;
+  background-color: var(--primary-color);
+  display: flex;
+  justify-content: space-between;
+}
+
+a {
+  text-decoration: none;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+  font-family: sans-serif;
+}
+
+/* Hide checkbox */
+.dropdown input {
+  display: none;
+}
+
+/* Dropdown button */
+.dropdown label {
+  display: flex;
+  align-items: center;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Arrow icon */
+.dropdown label::after {
+  content: "▼";
+  font-size: 12px;
+  margin-left: 8px;
+  transition: transform 0.2s;
+}
+
+/* Rotate arrow when open */
+.dropdown input:checked+label::after {
+  transform: rotate(180deg);
+}
+
+/* Dropdown content */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  font-size: 14px;
+  margin-top: 8px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 0 5px;
+  min-width: 1px;
+  border-radius: 6px;
+  overflow: hidden;
+  z-index: 10;
+}
+
+/* Show dropdown when checked */
+.dropdown input:checked~.dropdown-content {
+  display: block;
+}
+
+.dropdown-content a {
+  display: flex;
+  align-items: center;
+  padding: 2px;
+  color: #333;
+  text-decoration: none;
+}
+
+.dropdown img {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+/* Head 2 */
+.head-2 {
+  display: flex;
+  gap: 10px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.head-2 div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Head-2 END  */
+
+.sub-nav {
+  display: flex;
+  padding: 20px;
+  justify-content: space-between;
+  background-color: #ffffff;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+
+}
+
+.sub-nav div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sub-nav div ul {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Hero Section */
+.hero-section {
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  color: black;
+  padding: 15px;
+  background-color: #ebfffe;
+}
+
+.hero-section .left {
+  width: 450px;
+}
+
+.hero-section .left :first-child {
+  font-size: 20px;
+}
+
+.hero-section h1 {
+  font-size: 44px;
+}
+
+.hero-section .left :nth-child(3) {
+  font-size: 12 px;
+  margin-bottom: 20px;
+}
+
+.hero-section .right {
+  position: absolute;
+  right: 0px;
+}
+
+.wrapper-hero-search {
+  display: flex;
+  justify-content: center;
+  margin-top: -50px;
+}
+
+.hero-search {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 1000px;
+  height: 100px;
+  padding: 15px;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+  box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 48px;
+  border-radius: 10px;
+}
+
+.hero-search input {
+  background-color: transparent;
+  border: none;
+  padding: 8px;
+  color: rgb(0, 0, 0);
+}
+
+.hero-search input[type="search"]:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.line {
+  width: 1px;
+  height: 80px;
+  background: #000;
+  margin: 10px;
+}
+
+.hero-search-btn button {
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  width: 100px;
+  height: 100px;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: var(--primary-color);
+  border: none;
+  color: white;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.whyus {
+  font-weight: 600;
+  margin-top: 120px;
+  padding: 20px;
+}
+
+.cars {
+  background-color: #ebfffe;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+  width: 100%;
+}
+
+.car-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: 10px;
+  height: 300px;
+  width: 300px;
+  cursor: pointer;
+}
+
+.Seemore-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background-color: #0D585F; */
+  width: 100%;
+
+}
+
+.seemore-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+  padding: 10px;
+  border-radius: 10px;
+  width: 250px;
+  transition-duration: 500ms;
+  cursor: pointer;
+
+}
+
+.seemore-btn:hover {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  /* border: none; */
+  transform: scale(0.9);
+}
+
+.Book-car {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+
+}
+
+.filter {
+  display: flex;
+  gap: 40px;
+}
+
+#price {
+  width: 90px;
+  padding: 8px;
+  background-color: transparent;
+  border-radius: 5px;
+
+}
+
+.car-card2 {
+  display: flex;
+}
+
+.card {
+  width: 250px;
+  height: 350px;
+  background-color: #ffffff;
+  position: relative;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+  cursor: pointer;
+
+}
+
+.card h3 {
+  margin-top: 10px;
+  position: absolute;
+  left: 10px;
+}
+
+.card button {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 10px;
+  border: none;
+  border-radius: 0 0 10px 10px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  background-color: #0D585F;
+  cursor: pointer;
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.Rental-details {
+  display: flex;
+  gap: 50px;
+  margin-top: 50px;
+}
+
+.Rental-details-rigth {
+  display: flex;
+}
+
+.Rental-details-left h1 {
+  width: 500px;
+  margin-top: 10px;
+}
+
+.Rental-details-left h1+p {
+  font-size: 12px;
+  width: 500px;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.Reviews {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background-color: #ebfffe;
+  padding: 10px;
+
+}
+
+.Reviews h1 {
+  width: 600px;
+  text-align: center;
+}
+
+.Reviews p {
+  width: 500px;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.Review1 {
+  position: relative;
+  width: 250px;
+  height: 300px;
+  border-radius: 6px;
+  padding: 10px;
+  box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 48px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  color: #000;
+  gap: 6px;
+}
+
+#Man1 {
+  width: 90px;
+  /* size of circle */
+  height: 90px;
+  border-radius: 50%;
+  background-size: cover;
+  /* makes it perfectly circular */
+  overflow: hidden;
+}
+
+#Man1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* prevents stretching */
+  object-position: center;
+  /* centers the image */
+}
+
+.Review1 p {
+  width: 200px;
+}
+
+.Review2 {
+  position: relative;
+  width: 300px;
+  height: 340px;
+  border-radius: 6px;
+  padding: 10px;
+  box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 48px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  color: #000;
+  gap: 6px;
+}
+
+.Review2 p {
+  width: 250px;
+}
